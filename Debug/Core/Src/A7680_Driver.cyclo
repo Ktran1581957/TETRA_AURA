@@ -1,0 +1,3 @@
+../Core/Src/A7680_Driver.c:14:9:A7680_Init	5
+../Core/Src/A7680_Driver.c:66:6:A7680_Send_Emergency_SMS	1
+../Core/Src/A7680_Driver.c:93:6:A7680_Make_Emergency_Call	1
